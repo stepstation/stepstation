@@ -1,0 +1,9 @@
+*.ps1
+_tools/
+_ref/
+application/cache/*
+!application/cache/index.html
+application/logs/*
+!application/logs/index.html
+uploads/pembayaran/*
+!uploads/pembayaran/.htaccess
